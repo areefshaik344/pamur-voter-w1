@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pamur-voter-w1-v18';
+const CACHE_NAME = 'pamur-voter-w1-v20';
 self.addEventListener('install', (e) => {
   e.waitUntil(
     caches.open(CACHE_NAME).then((cache) => cache.addAll(['./', 'index.html']))
